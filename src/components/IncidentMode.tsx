@@ -60,7 +60,7 @@ function IncidentMode({ onClose }: IncidentModeProps) {
   const results = nearestByCategory()
 
   return (
-    <div className="absolute inset-x-0 bottom-0 z-[1000] sm:inset-x-auto sm:bottom-4 sm:left-4 sm:w-80">
+    <div className="absolute inset-x-0 bottom-0 z-1000 sm:inset-x-auto sm:bottom-4 sm:left-4 sm:w-80">
       <div className="bg-white rounded-t-2xl sm:rounded-2xl shadow-2xl p-4 max-h-[60vh] overflow-y-auto border-t-4 border-red-600 sm:border-t sm:border-gray-200">
         <div className="flex justify-between items-center mb-3">
           <h2 className="text-lg font-bold text-gray-900">Incident Mode</h2>

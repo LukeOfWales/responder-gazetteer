@@ -48,7 +48,7 @@ function AssetCard({ asset, incidentLat, incidentLng, onClose }: AssetCardProps)
 
       <div className="space-y-2 text-sm">
         {straightLineKm !== null && (
-          <div className="bg-blue-50 rounded px-2 py-1">
+          <div className="bg-blue-50 rounded-sm px-2 py-1">
             <span className="font-semibold">Distance from incident:</span>{' '}
             {formatDistance(straightLineKm)} (straight line)
           </div>
@@ -107,7 +107,7 @@ function AssetCard({ asset, incidentLat, incidentLng, onClose }: AssetCardProps)
             href={`https://www.google.com/maps/dir/?api=1&destination=${asset.latitude},${asset.longitude}`}
             target="_blank"
             rel="noopener noreferrer"
-            className="block w-full bg-blue-600 text-white py-2 px-4 rounded hover:bg-blue-700 text-center font-semibold"
+            className="block w-full bg-blue-600 text-white py-2 px-4 rounded-sm hover:bg-blue-700 text-center font-semibold"
           >
             Navigate
           </a>

@@ -61,7 +61,7 @@ function Search() {
             setShowResults(false)
           }}
           placeholder="Search place, postcode, town..."
-          className="flex-1 px-3 py-2 rounded-lg bg-white text-gray-900 placeholder-gray-400 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 text-base"
+          className="flex-1 px-3 py-2 rounded-lg bg-white text-gray-900 placeholder-gray-400 border border-gray-300 focus:outline-hidden focus:ring-2 focus:ring-blue-500 text-base"
         />
         <button
           type="submit"
@@ -73,7 +73,7 @@ function Search() {
       </form>
 
       {showResults && (
-        <div className="absolute top-full left-0 right-0 mt-1 bg-white rounded-lg shadow-xl border border-gray-200 overflow-hidden z-[1200]">
+        <div className="absolute top-full left-0 right-0 mt-1 bg-white rounded-lg shadow-xl border border-gray-200 overflow-hidden z-1200">
           {results.length === 0 ? (
             <div className="px-4 py-3 text-sm text-gray-500">No results found.</div>
           ) : (
