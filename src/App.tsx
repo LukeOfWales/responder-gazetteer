@@ -169,7 +169,7 @@ function App() {
 
   return (
     <div className="flex flex-col h-screen">
-      <header className="bg-blue-900 text-white px-3 py-2 shadow-md z-[1100] relative">
+      <header className="bg-blue-900 text-white px-3 py-2 shadow-md z-1100 relative">
         <div className="flex items-center justify-between gap-2">
           <div className="min-w-0">
             <h1 className="text-lg sm:text-2xl font-bold leading-tight truncate">
@@ -181,7 +181,7 @@ function App() {
           </div>
           <button
             onClick={() => setShowIncidentMode(!showIncidentMode)}
-            className="flex-shrink-0 bg-red-600 text-white px-3 py-2 rounded-lg shadow active:bg-red-700 font-semibold text-sm whitespace-nowrap"
+            className="shrink-0 bg-red-600 text-white px-3 py-2 rounded-lg shadow-sm active:bg-red-700 font-semibold text-sm whitespace-nowrap"
           >
             {showIncidentMode ? 'Close' : 'Incident'}
           </button>
@@ -212,7 +212,7 @@ function App() {
         {showIncidentMode && <IncidentMode onClose={() => setShowIncidentMode(false)} />}
 
         {selectedAsset && (
-          <div className="absolute inset-x-0 bottom-0 z-[1000] sm:inset-x-auto sm:top-4 sm:right-4 sm:bottom-auto sm:w-96">
+          <div className="absolute inset-x-0 bottom-0 z-1000 sm:inset-x-auto sm:top-4 sm:right-4 sm:bottom-auto sm:w-96">
             <AssetCard
               asset={selectedAsset}
               incidentLat={incidentLocation?.lat ?? null}

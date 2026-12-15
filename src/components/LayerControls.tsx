@@ -24,7 +24,7 @@ function LayerControls() {
   }
 
   return (
-    <div className="absolute top-2 right-2 z-[1000]">
+    <div className="absolute top-2 right-2 z-1000">
       {/* Toggle button */}
       <button
         onClick={() => setOpen(!open)}
@@ -57,7 +57,7 @@ function LayerControls() {
               return (
                 <label
                   key={category.id}
-                  className="flex items-center gap-2 cursor-pointer hover:bg-gray-100 rounded px-2 py-2"
+                  className="flex items-center gap-2 cursor-pointer hover:bg-gray-100 rounded-sm px-2 py-2"
                 >
                   <input
                     type="checkbox"
@@ -66,7 +66,7 @@ function LayerControls() {
                     className="h-5 w-5 accent-blue-600"
                   />
                   <span
-                    className="inline-block w-3 h-3 rounded-full flex-shrink-0"
+                    className="inline-block w-3 h-3 rounded-full shrink-0"
                     style={{ backgroundColor: categoryStyles[category.id].color }}
                   />
                   <span className="text-sm text-gray-800">{category.label}</span>
